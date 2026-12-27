@@ -17,4 +17,4 @@ Almost all of that work sits in private repositories. I'm starting to publish th
 
 PHP with Laravel and CodeIgniter 4, TypeScript with Node and React, MySQL, PostgreSQL, Redis, Docker.
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/nathanalmeida-4591b115b) or at contato@allmeidatech.com. Português or English, both fine.
+Reach me at contato@allmeidatech.com. Português or English, both fine.
