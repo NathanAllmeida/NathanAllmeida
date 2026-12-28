@@ -7,9 +7,6 @@ I build the parts of a system that can't get the numbers wrong, mostly in PHP an
 
 ### Code you can read
 
-**[backend-challenge](https://github.com/NathanAllmeida/backend-challenge)**<br>
-The animation above, as a real service. It settles bets and keeps wallet balances correct when messages arrive twice, out of order, or at three instances at once. I wrote it for a technical challenge, and the decisions and limits are in [ARCHITECTURE.md](https://github.com/NathanAllmeida/backend-challenge/blob/HEAD/ARCHITECTURE.md).
-
 **[HeliosGen](https://github.com/SegFault42/HeliosGen)**<br>
 Two open pull requests: [making the desktop app build on Windows](https://github.com/SegFault42/HeliosGen/pull/45) and [fixing an image node that ignored clicks](https://github.com/SegFault42/HeliosGen/pull/46).
 
